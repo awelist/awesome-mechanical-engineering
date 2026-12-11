@@ -79,6 +79,7 @@
 - **[TRNSYS](http://www.trnsys.com/)** - A flexible software for simulating energy systems.
 - **[HeatCAD](https://www.heatcad.com/)** - A tool for designing and simulating HVAC systems.
 - **[OpenFLUME](https://github.com/OpenFLUME/OpenFLUME)** - Open source thermo-fluid network solver for steady and transient flow and heat-transfer simulations.
+- **[SafetyCodePrep Trade Formulas](https://github.com/bianhai-111/safetycodeprep-trade-formulas)** - Zero-dependency Python and Node.js MIT library for R-717 ammonia thermodynamics, ASME boiler efficiency/blowdown math, and crane/rigging load calculations.
 
 ## Open-Source Tools
 
