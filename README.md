@@ -30,6 +30,7 @@
 - **[What is Mechanical Engineering?](https://en.wikipedia.org/wiki/Mechanical_engineering)** - An overview of the field and its subdisciplines.
 - **[ASME (American Society of Mechanical Engineers)](https://www.asme.org/)** - Resources, standards, and journals for mechanical engineers.
 - **[Engineering Toolbox](https://www.engineeringtoolbox.com/)** - Handy tools and references for mechanical engineers.
+- **[MechWiki](https://mechwiki.com/en/calc)** - Free step-by-step mechanical sizing calculators and illustrated standard-component reference.
 
 ## CAD (Computer-Aided Design)
 
