@@ -38,6 +38,7 @@
 - **[Fusion 360](https://www.autodesk.com/products/fusion-360/overview)** - A cloud-based CAD/CAM/CAE tool for collaborative design.
 - **[Creo](https://www.ptc.com/en/products/creo)** - A comprehensive CAD solution for parametric modeling.
 - **[Onshape](https://www.onshape.com/)** - A cloud-native CAD platform for collaborative design.
+- **[Archee Studio](https://archee.studio/)** - Agentic 2D mechanical CAD that generates unit-checked calculations, editable DXF/DWG sheets, and reports from one design record.
 
 ## Simulation and Analysis
 
@@ -96,6 +97,7 @@
 - **[Khan Academy: Engineering](https://www.khanacademy.org/)** - Free lessons on engineering fundamentals.
 - **[YouTube Channels](https://www.youtube.com/)** - Channels like Practical Engineering and Real Engineering for engaging content.
 - **[Books on Mechanical Engineering](https://www.goodreads.com/)** - Popular books like *Shigley's Mechanical Engineering Design*.
+- **[Archee Free Mechanical Calculators](https://archee.studio/tools/)** - Free browser calculators and charts for ISO 286 fits, ISO 1101 GD&T, ISO 281 bearing life, spur gears, keyways, and bolt torque.
 
 ## Community and Forums
 
