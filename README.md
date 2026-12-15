@@ -30,6 +30,7 @@
 - **[What is Mechanical Engineering?](https://en.wikipedia.org/wiki/Mechanical_engineering)** - An overview of the field and its subdisciplines.
 - **[ASME (American Society of Mechanical Engineers)](https://www.asme.org/)** - Resources, standards, and journals for mechanical engineers.
 - **[Engineering Toolbox](https://www.engineeringtoolbox.com/)** - Handy tools and references for mechanical engineers.
+- **[Connector Clearance Calculator](https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html)** - Checks a rectangular panel opening against a plug housing and returns the tightest edge gap in millimetres, accounting for centre offset and alignment tolerances.
 
 ## CAD (Computer-Aided Design)
 
