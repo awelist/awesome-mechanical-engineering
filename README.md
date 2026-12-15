@@ -38,6 +38,7 @@
 - **[Fusion 360](https://www.autodesk.com/products/fusion-360/overview)** - A cloud-based CAD/CAM/CAE tool for collaborative design.
 - **[Creo](https://www.ptc.com/en/products/creo)** - A comprehensive CAD solution for parametric modeling.
 - **[Onshape](https://www.onshape.com/)** - A cloud-native CAD platform for collaborative design.
+- **[openSolid](https://github.com/winterlzd/openSolid)** - A parametric CAD prototype for modeling mechanical parts from sketches and generating engineering drawings.
 
 ## Simulation and Analysis
 
