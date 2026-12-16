@@ -38,6 +38,7 @@
 - **[Fusion 360](https://www.autodesk.com/products/fusion-360/overview)** - A cloud-based CAD/CAM/CAE tool for collaborative design.
 - **[Creo](https://www.ptc.com/en/products/creo)** - A comprehensive CAD solution for parametric modeling.
 - **[Onshape](https://www.onshape.com/)** - A cloud-native CAD platform for collaborative design.
+- **[PrivCAD](https://privcad.com/step-viewer/)** - Free browser-local STEP, IGES, DXF, 3MF, STL, OBJ, and G-Code viewer with X/Y/Z cross-section slicing, alloy mass estimates, and STL repair (0 bytes uploaded; excludes closed `.dwg`).
 
 ## Simulation and Analysis
 
