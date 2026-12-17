@@ -30,6 +30,7 @@
 - **[What is Mechanical Engineering?](https://en.wikipedia.org/wiki/Mechanical_engineering)** - An overview of the field and its subdisciplines.
 - **[ASME (American Society of Mechanical Engineers)](https://www.asme.org/)** - Resources, standards, and journals for mechanical engineers.
 - **[Engineering Toolbox](https://www.engineeringtoolbox.com/)** - Handy tools and references for mechanical engineers.
+- **[Torsio](https://torsio.app/)** - Free browser-based calculator for the preliminary sizing of shafts, gears, bolted joints, ISO fits and 2D frames, with a PDF calculation report.
 
 ## CAD (Computer-Aided Design)
 
