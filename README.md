@@ -46,6 +46,7 @@
 - **[Abaqus](https://www.3ds.com/products-services/simulia/products/abaqus/)** - Advanced FEA software for structural analysis.
 - **[MATLAB](https://www.mathworks.com/products/matlab.html)** - A platform for numerical computation and simulation.
 - **[OpenFOAM](https://www.openfoam.com/)** - An open-source tool for computational fluid dynamics (CFD) simulations.
+- **[Quiet-Limit](https://github.com/nazeeh111/Quiet-Limit)** - Continuous acoustic absorber minimum-thickness bounds under manufacturing tolerances, with checked CAD and a blinded test protocol (physical results pending).
 
 ## Materials Science
 
