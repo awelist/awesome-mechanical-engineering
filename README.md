@@ -87,6 +87,7 @@
 - **[Salome](https://www.salome-platform.org/)** - A platform for pre- and post-processing for numerical simulations.
 - **[ParaView](https://www.paraview.org/)** - Open-source data analysis and visualization software.
 - **[Calculix](http://www.calculix.de/)** - An open-source FEA software for structural analysis.
+- **[AgentFEM](https://github.com/haoming-luo/agentfem)** - A FEniCSx-based Python platform for finite element analysis, including sheet metal forming and springback.
 - **[KiCAD](https://kicad.org/)** - An open-source tool for designing electronic circuits in mechatronics.
 - **[mesh2cad](https://github.com/emirmrkaljevic/mesh2cad)** - An open-source tool that converts STL meshes of simple mechanical parts into STEP and editable parametric CadQuery, OpenSCAD, and FreeCAD scripts.
 
