@@ -89,6 +89,7 @@
 - **[Calculix](http://www.calculix.de/)** - An open-source FEA software for structural analysis.
 - **[KiCAD](https://kicad.org/)** - An open-source tool for designing electronic circuits in mechatronics.
 - **[mesh2cad](https://github.com/emirmrkaljevic/mesh2cad)** - An open-source tool that converts STL meshes of simple mechanical parts into STEP and editable parametric CadQuery, OpenSCAD, and FreeCAD scripts.
+- **[Ratchet](https://github.com/ratchet-design/ratchet)** - Free, open-source local MCP server for mechanical FEA on single parts (STEP in, safety factor, stress pictures and report out); GPL-3.0-or-later.
 
 ## Educational Resources
 
