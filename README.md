@@ -89,6 +89,7 @@
 - **[Calculix](http://www.calculix.de/)** - An open-source FEA software for structural analysis.
 - **[KiCAD](https://kicad.org/)** - An open-source tool for designing electronic circuits in mechatronics.
 - **[mesh2cad](https://github.com/emirmrkaljevic/mesh2cad)** - An open-source tool that converts STL meshes of simple mechanical parts into STEP and editable parametric CadQuery, OpenSCAD, and FreeCAD scripts.
+- **[CalcBasis](https://calcbasis.com)** - An open-source engineering calculation engine and MCP server for AI agents, covering threaded fasteners, welds, piping, pressure vessels and heat exchangers, structural steel, and loads, with unit checking and standards citations.
 
 ## Educational Resources
 
