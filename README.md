@@ -92,6 +92,7 @@
 
 ## Educational Resources
 
+- **[Fertigungsfluss-Labor](https://freezweb.github.io/maschinenmeldungen-lernen/fertigungsfluss-labor/)** - Browser-based learning exercise for mapping fictional CSV production orders and distinguishing receipt, validation and simulated application. German and English controls; no machine connection.
 - **[MIT OpenCourseWare: Mechanical Engineering](https://ocw.mit.edu/courses/mechanical-engineering/)** - Free courses covering a wide range of mechanical engineering topics.
 - **[NPTEL Mechanical Engineering Courses](https://nptel.ac.in/course.html)** - Online courses from Indian Institutes of Technology (IITs).
 - **[Khan Academy: Engineering](https://www.khanacademy.org/)** - Free lessons on engineering fundamentals.
