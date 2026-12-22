@@ -63,6 +63,7 @@
 - **[Siemens NX](https://www.plm.automation.siemens.com/global/en/products/nx/)** - A tool for integrated design and manufacturing.
 - **[CNC Simulator Pro](https://cncsimulator.com/)** - A CNC machine simulation software.
 - **[RobotStudio](https://new.abb.com/products/robotics/robotstudio)** - A tool for robot programming and manufacturing simulation.
+- **[RuiYu Die Casting Toolkit](https://rycastings.com/die-casting-tools/)** - Free alloy/surface-finish selectors and mold, die-casting and machining cost calculators. No sign-up.
 
 ## Robotics and Mechatronics
 
