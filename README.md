@@ -39,6 +39,7 @@
 - **[Fusion 360](https://www.autodesk.com/products/fusion-360/overview)** - A cloud-based CAD/CAM/CAE tool for collaborative design.
 - **[Creo](https://www.ptc.com/en/products/creo)** - A comprehensive CAD solution for parametric modeling.
 - **[Onshape](https://www.onshape.com/)** - A cloud-native CAD platform for collaborative design.
+- **[Xiaoer Omia](https://xiaoeromia.com/autocad-viewer)** - Local Mac and Windows viewer for 2D DWG/DXF (layers, text fixes saved as a new file, vector PDF export with searchable text for supported CAD text), read-only 3D STEP/STP (with two-point measuring), read-only SketchUp/Rhino/Blender previews, Grasshopper definitions (read-only), CorelDRAW X4+ embedded previews, and 150+ formats.
 
 ## Simulation and Analysis
 
