@@ -97,6 +97,7 @@
 - **[Khan Academy: Engineering](https://www.khanacademy.org/)** - Free lessons on engineering fundamentals.
 - **[YouTube Channels](https://www.youtube.com/)** - Channels like Practical Engineering and Real Engineering for engaging content.
 - **[Books on Mechanical Engineering](https://www.goodreads.com/)** - Popular books like *Shigley's Mechanical Engineering Design*.
+- **[How Cars Work in 3D](https://ocsaly.com/how-it-works/)** - Free browser lessons with rotatable, animated 3D models of car systems such as engines, gearboxes, differentials, brakes and turbochargers, including common faults.
 
 ## Community and Forums
 
