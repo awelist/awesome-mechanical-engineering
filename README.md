@@ -39,6 +39,7 @@
 - **[Fusion 360](https://www.autodesk.com/products/fusion-360/overview)** - A cloud-based CAD/CAM/CAE tool for collaborative design.
 - **[Creo](https://www.ptc.com/en/products/creo)** - A comprehensive CAD solution for parametric modeling.
 - **[Onshape](https://www.onshape.com/)** - A cloud-native CAD platform for collaborative design.
+- **[Meshsmith](https://github.com/TankTopGorilla/Meshsmith)** - A free, offline, source-available desktop and CLI converter that turns STL/OBJ/PLY/glTF/FBX meshes and 3D scans into editable STEP and IGES CAD solids using analytic primitive fitting and bicubic NURBS auto-surfacing.
 
 ## Simulation and Analysis
 
