@@ -89,6 +89,7 @@
 - **[Calculix](http://www.calculix.de/)** - An open-source FEA software for structural analysis.
 - **[KiCAD](https://kicad.org/)** - An open-source tool for designing electronic circuits in mechatronics.
 - **[mesh2cad](https://github.com/emirmrkaljevic/mesh2cad)** - An open-source tool that converts STL meshes of simple mechanical parts into STEP and editable parametric CadQuery, OpenSCAD, and FreeCAD scripts.
+- **[Argent](https://github.com/TankTopGorilla/Argent)** - An MIT-licensed offline 3D tube and profile nesting tool for laser cutting that reads STEP/IGES geometry, optimizes miter and fishmouth common cuts, and exports collision-verified CAM STEP files.
 
 ## Educational Resources
 
