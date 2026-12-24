@@ -71,6 +71,7 @@
 - **[Gazebo](http://gazebosim.org/)** - A robotics simulator for designing and testing robotic systems.
 - **[KUKA Sim](https://www.kuka.com/en-us/products/software/planning-and-simulation/kuka-sim)** - A tool for simulating robotic manufacturing processes.
 - **[Arduino](https://www.arduino.cc/)** - A microcontroller platform widely used in robotics and mechatronics.
+- **[OPTYRON Fiber Tether Calculators](https://www.fiberopticlinks.com/tools/)** - Free calculators for fiber tethers on ground robots and ROVs, covering cable pull around bends, battery range, optical loss, and tether weight in water.
 
 ## Thermal and Fluid Systems
 
