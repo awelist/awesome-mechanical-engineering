@@ -31,6 +31,7 @@
 - **[ASME (American Society of Mechanical Engineers)](https://www.asme.org/)** - Resources, standards, and journals for mechanical engineers.
 - **[Engineering Toolbox](https://www.engineeringtoolbox.com/)** - Handy tools and references for mechanical engineers.
 - **[Glenino Carbon Geometry Calculator](https://carbon.glenino.com/tube-sheet-calculator)** - Free round-tube and rectangular-sheet volume calculator with mm/in conversion and optional user-density mass estimates.
+- **[AlliedMesh Metal Weight Calculator](https://filters.alliedmesh.com/metal-weight-calculator/)** - Free weight calculator for plate, pipe, bar, perforated sheet, wedge wire and woven mesh, with hole counts and DXF export.
 
 ## CAD (Computer-Aided Design)
 
