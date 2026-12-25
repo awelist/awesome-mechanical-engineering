@@ -31,6 +31,7 @@
 - **[ASME (American Society of Mechanical Engineers)](https://www.asme.org/)** - Resources, standards, and journals for mechanical engineers.
 - **[Engineering Toolbox](https://www.engineeringtoolbox.com/)** - Handy tools and references for mechanical engineers.
 - **[Glenino Carbon Geometry Calculator](https://carbon.glenino.com/tube-sheet-calculator)** - Free round-tube and rectangular-sheet volume calculator with mm/in conversion and optional user-density mass estimates.
+- [ISO 286 Limits & Fits Calculator](https://vantechcncproducts.com/iso-286-limits-fits-calculator/) - Free, no-login browser calculator for ISO 286 hole and shaft fits (H7/g6, H7/h6, H7/m6, H7/p6) with instant micron clearance and interference values.
 
 ## CAD (Computer-Aided Design)
 
