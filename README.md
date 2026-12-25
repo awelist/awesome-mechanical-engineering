@@ -89,6 +89,7 @@
 - **[Calculix](http://www.calculix.de/)** - An open-source FEA software for structural analysis.
 - **[KiCAD](https://kicad.org/)** - An open-source tool for designing electronic circuits in mechatronics.
 - **[mesh2cad](https://github.com/emirmrkaljevic/mesh2cad)** - An open-source tool that converts STL meshes of simple mechanical parts into STEP and editable parametric CadQuery, OpenSCAD, and FreeCAD scripts.
+- **[EasyPDM](https://github.com/pawelcel/EasyPDM)** - An open-source, self-hosted product data management (PDM) system for CAD files, with part numbers, revisions, BOMs, and add-ons for SolidWorks, FreeCAD, SolidCraft, and MitCad.
 
 ## Educational Resources
 
