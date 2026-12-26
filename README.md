@@ -80,6 +80,7 @@
 - **[TRNSYS](http://www.trnsys.com/)** - A flexible software for simulating energy systems.
 - **[HeatCAD](https://www.heatcad.com/)** - A tool for designing and simulating HVAC systems.
 - **[OpenFLUME](https://github.com/OpenFLUME/OpenFLUME)** - Open source thermo-fluid network solver for steady and transient flow and heat-transfer simulations.
+- **[OpenHX-Studio](https://github.com/ltt2003m-hash/open-hx-studio)** - Open-source Python and browser thermo-hydraulic solver, multi-acid dew-point matrix, and DN15–DN600 five-standard flange CAD/CAM exporter (AP214 STEP, R12 DXF, STL, CNC G-Code).
 
 ## Open-Source Tools
 
