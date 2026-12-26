@@ -97,6 +97,7 @@
 - **[Khan Academy: Engineering](https://www.khanacademy.org/)** - Free lessons on engineering fundamentals.
 - **[YouTube Channels](https://www.youtube.com/)** - Channels like Practical Engineering and Real Engineering for engaging content.
 - **[Books on Mechanical Engineering](https://www.goodreads.com/)** - Popular books like *Shigley's Mechanical Engineering Design*.
+- **[Sidechair: Mechanical Engineering Guides](https://sidechair.io/learn/mechanical-engineering/)** - Free guides to core mechanical engineering topics, with 3D models you can turn around in the browser.
 
 ## Community and Forums
 
