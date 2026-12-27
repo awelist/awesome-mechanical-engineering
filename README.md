@@ -31,6 +31,7 @@
 - **[ASME (American Society of Mechanical Engineers)](https://www.asme.org/)** - Resources, standards, and journals for mechanical engineers.
 - **[Engineering Toolbox](https://www.engineeringtoolbox.com/)** - Handy tools and references for mechanical engineers.
 - **[Glenino Carbon Geometry Calculator](https://carbon.glenino.com/tube-sheet-calculator)** - Free round-tube and rectangular-sheet volume calculator with mm/in conversion and optional user-density mass estimates.
+- **[IPtorch](https://iptorch.com/mechanical-prior-art-search)** - Mechanical patent prior-art search and element-by-element claim charts across 7.2M+ US utility grants (1976+) and EP publications (Dec 1978+), with free text/file search and a public remote MCP connector.
 
 ## CAD (Computer-Aided Design)
 
