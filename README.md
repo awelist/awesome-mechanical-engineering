@@ -89,6 +89,8 @@
 - **[Calculix](http://www.calculix.de/)** - An open-source FEA software for structural analysis.
 - **[KiCAD](https://kicad.org/)** - An open-source tool for designing electronic circuits in mechatronics.
 - **[mesh2cad](https://github.com/emirmrkaljevic/mesh2cad)** - An open-source tool that converts STL meshes of simple mechanical parts into STEP and editable parametric CadQuery, OpenSCAD, and FreeCAD scripts.
+- **[MechE & Robotics Quick Calc](https://micro-tools-studio.pages.dev/meche-robotics-calc)** - Zero-tracking client-side browser calculator for motor/gearbox inertia sweeps, ASME Y14.5 1D tolerance stack-up (WC/RSS), beam deflection, and ISO M2–M12 bolt torque (MIT source on GitHub).
+
 
 ## Educational Resources
 
