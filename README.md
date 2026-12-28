@@ -30,6 +30,7 @@
 - **[What is Mechanical Engineering?](https://en.wikipedia.org/wiki/Mechanical_engineering)** - An overview of the field and its subdisciplines.
 - **[ASME (American Society of Mechanical Engineers)](https://www.asme.org/)** - Resources, standards, and journals for mechanical engineers.
 - **[Engineering Toolbox](https://www.engineeringtoolbox.com/)** - Handy tools and references for mechanical engineers.
+- **[Glenino Carbon Geometry Calculator](https://carbon.glenino.com/tube-sheet-calculator)** - Free round-tube and rectangular-sheet volume calculator with mm/in conversion and optional user-density mass estimates.
 
 ## CAD (Computer-Aided Design)
 
@@ -39,6 +40,7 @@
 - **[Creo](https://www.ptc.com/en/products/creo)** - A comprehensive CAD solution for parametric modeling.
 - **[Onshape](https://www.onshape.com/)** - A cloud-native CAD platform for collaborative design.
 - **[PrivCAD](https://privcad.com/step-viewer/)** - Free browser-local STEP, IGES, DXF, 3MF, STL, OBJ, and G-Code viewer with X/Y/Z cross-section slicing, alloy mass estimates, and STL repair (0 bytes uploaded; excludes closed `.dwg`).
+- **[openSolid](https://github.com/winterlzd/openSolid)** - A parametric CAD prototype for modeling mechanical parts from sketches and generating engineering drawings.
 
 ## Simulation and Analysis
 
