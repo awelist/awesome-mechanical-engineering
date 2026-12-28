@@ -82,6 +82,7 @@
 - **[TRNSYS](http://www.trnsys.com/)** - A flexible software for simulating energy systems.
 - **[HeatCAD](https://www.heatcad.com/)** - A tool for designing and simulating HVAC systems.
 - **[OpenFLUME](https://github.com/OpenFLUME/OpenFLUME)** - Open source thermo-fluid network solver for steady and transient flow and heat-transfer simulations.
+- [VixWall LED Wall Power & HVAC BTU Calculator](https://vixwall.com/tools/led-wall-power-amp-calculator) - Free browser calculator for commercial LED video wall heat dissipation (HVAC BTU/hr), average/full-white peak kW, 1-phase/3-phase PF 0.90 feeder amps, and NEC 125% breaker sizing.
 
 ## Open-Source Tools
 
