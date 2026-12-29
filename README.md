@@ -98,6 +98,7 @@
 - **[Khan Academy: Engineering](https://www.khanacademy.org/)** - Free lessons on engineering fundamentals.
 - **[YouTube Channels](https://www.youtube.com/)** - Channels like Practical Engineering and Real Engineering for engaging content.
 - **[Books on Mechanical Engineering](https://www.goodreads.com/)** - Popular books like *Shigley's Mechanical Engineering Design*.
+- **[Everoyal Robotics & CNC Engineering Handbook](https://everoyal-engineering-handbook.readthedocs.io/en/latest/)** - A 34-page CC-BY-4.0 engineering handbook for small-batch robot enclosures, CNC machining, sheet-metal interfaces, and finishing documentation.
 
 ## Community and Forums
 
