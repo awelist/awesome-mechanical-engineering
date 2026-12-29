@@ -10,6 +10,7 @@ toc = auto
     | - **[ASME (American Society of Mechanical Engineers)](https://www.asme.org/)** - Resources, standards, and journals for mechanical engineers.
     | - **[Engineering Toolbox](https://www.engineeringtoolbox.com/)** - Handy tools and references for mechanical engineers.
     | - **[Glenino Carbon Geometry Calculator](https://carbon.glenino.com/tube-sheet-calculator)** - Free round-tube and rectangular-sheet volume calculator with mm/in conversion and optional user-density mass estimates.
+    | - [Torsio Engineering](https://torsio.app/) - Free browser-based preliminary machine-design calculator for shafts, gears, bolted joints, timing belts, ISO fits, and 2D frames, with documented calculation methods and PDF reports.
   }
 
   section "CAD (Computer-Aided Design)" {
@@ -64,12 +65,14 @@ toc = auto
   }
 
   section "Open-Source Tools" {
+    | - **[AgentFEM](https://github.com/haoming-luo/agentfem)** - Open-source Python-based finite-element platform for structural mechanics, material behavior, forming, heat transfer, and dynamics, with reproducible simulation workflows and optional AI-agent integration.
     | - **[FreeCAD](https://www.freecadweb.org/)** - An open-source parametric CAD tool.
     | - **[Salome](https://www.salome-platform.org/)** - A platform for pre- and post-processing for numerical simulations.
     | - **[ParaView](https://www.paraview.org/)** - Open-source data analysis and visualization software.
     | - **[Calculix](http://www.calculix.de/)** - An open-source FEA software for structural analysis.
     | - **[KiCAD](https://kicad.org/)** - An open-source tool for designing electronic circuits in mechatronics.
     | - **[mesh2cad](https://github.com/emirmrkaljevic/mesh2cad)** - An open-source tool that converts STL meshes of simple mechanical parts into STEP and editable parametric CadQuery, OpenSCAD, and FreeCAD scripts.
+    | - **[Ratchet](https://github.com/ratchet-design/ratchet)** - Free, GPL-3.0 open-source local FEA application with MCP integration for AI-assisted mechanical analysis using build123d, Gmsh, and CalculiX; includes stress visualization, reporting, and engineering optimization tools.
   }
 
   section "Educational Resources" {
