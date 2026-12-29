@@ -26,6 +26,7 @@
 - **[What is Mechanical Engineering?](https://en.wikipedia.org/wiki/Mechanical_engineering)** - An overview of the field and its subdisciplines.
 - **[ASME (American Society of Mechanical Engineers)](https://www.asme.org/)** - Resources, standards, and journals for mechanical engineers.
 - **[Engineering Toolbox](https://www.engineeringtoolbox.com/)** - Handy tools and references for mechanical engineers.
+- **[Engineering Desk Calculators](https://chang-gi-kim.github.io/engineering-tools/)** - Browser-based mechanical and piping reference calculators for ASME/KS pipe schedule and fluid velocity, ISO 898-1 metric bolt torque, ISO 286 shaft/hole fits, and pump hydraulic power.
 - **[Glenino Carbon Geometry Calculator](https://carbon.glenino.com/tube-sheet-calculator)** - Free round-tube and rectangular-sheet volume calculator with mm/in conversion and optional user-density mass estimates.
 - [Torsio Engineering](https://torsio.app/) - Free browser-based preliminary machine-design calculator for shafts, gears, bolted joints, timing belts, ISO fits, and 2D frames, with documented calculation methods and PDF reports.
 
