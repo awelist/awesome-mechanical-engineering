@@ -28,6 +28,7 @@
 - [Engineering Toolbox](https://www.engineeringtoolbox.com/) – Handy tools and references for mechanical engineers.
 - [Glenino Carbon Geometry Calculator](https://carbon.glenino.com/tube-sheet-calculator) – Free round-tube and rectangular-sheet volume calculator with mm/in conversion and optional user-density mass estimates.
 - [Torsio Engineering](https://torsio.app/) – Free browser-based preliminary machine-design calculator for shafts, gears, bolted joints, timing belts, ISO fits, and 2D frames, with documented calculation methods and PDF reports.
+- [MechWiki](https://mechwiki.com/en/calc) – Bilingual mechanical engineering reference featuring design calculators, component and equipment encyclopedias, and interactive tools for mechanism analysis, motion sizing, gears, bearings, hydraulics, and structural design.
 
 ## CAD (Computer-Aided Design)
 
@@ -39,6 +40,7 @@
 - [PrivCAD](https://privcad.com/step-viewer/) – Free browser-local STEP, IGES, DXF, 3MF, STL, OBJ, and G-Code viewer with X/Y/Z cross-section slicing, alloy mass estimates, and STL repair (0 bytes uploaded; excludes closed `.dwg`).
 - [openSolid](https://github.com/winterlzd/openSolid) – A parametric CAD prototype for modeling mechanical parts from sketches and generating engineering drawings.
 - [outprinted](https://github.com/outprinted/outprinted) – Local-first parametric 3D CAD application built on build123d, with interactive parameters, simulation features, and OrcaSlicer integration.
+- [CAD Viewer](https://cad-viewer.elmshed.com/tools/step-viewer/) – Browser-based CAD viewer using client-side OpenCASCADE WebAssembly to inspect STEP assemblies with exploded views, sectioning, bounding-box information, and PNG export, alongside separate IGES, STL/OBJ, and DXF viewing tools.
 
 ## Simulation and Analysis
 
